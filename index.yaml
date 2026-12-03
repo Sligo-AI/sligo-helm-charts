@@ -3,7 +3,36 @@ entries:
   sligo-cloud:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.465495693Z"
+    created: "2026-12-03T10:36:47.620800435Z"
+    dependencies:
+    - alias: temporal-server
+      condition: temporal.selfHosted
+      name: temporal
+      repository: https://go.temporal.io/helm-charts
+      version: 1.2.0
+    - alias: langfuse-server
+      condition: langfuse.selfHosted
+      name: langfuse
+      repository: https://langfuse.github.io/langfuse-k8s
+      version: 2.3.1
+    description: Sligo Enterprise Platform - Complete application stack
+    digest: 0037e566a603f1b4f855aaaa470f39c19d5fe9bbf22752f3310e1be213633ef7
+    home: https://github.com/Sligo-AI/sligo-helm-charts
+    keywords:
+    - sligo
+    - cloud
+    - platform
+    maintainers:
+    - email: support@sligo.ai
+      name: Sligo Team
+    name: sligo-cloud
+    type: application
+    urls:
+    - https://sligo-ai.github.io/sligo-helm-charts/charts/sligo-cloud-1.3.11.tgz
+    version: 1.3.11
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-03T10:36:47.608283608Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -32,7 +61,7 @@ entries:
     version: 1.3.10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.550328107Z"
+    created: "2026-12-03T10:36:47.688043356Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -61,7 +90,7 @@ entries:
     version: 1.3.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.534353746Z"
+    created: "2026-12-03T10:36:47.676288214Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -90,7 +119,7 @@ entries:
     version: 1.3.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.52097696Z"
+    created: "2026-12-03T10:36:47.664263127Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -119,7 +148,7 @@ entries:
     version: 1.3.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.507035073Z"
+    created: "2026-12-03T10:36:47.653137626Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -148,7 +177,7 @@ entries:
     version: 1.3.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.492243077Z"
+    created: "2026-12-03T10:36:47.641128873Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -177,7 +206,7 @@ entries:
     version: 1.3.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.479338775Z"
+    created: "2026-12-03T10:36:47.631041722Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -206,7 +235,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.449353941Z"
+    created: "2026-12-03T10:36:47.596793765Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -235,7 +264,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.435966486Z"
+    created: "2026-12-03T10:36:47.585642937Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -264,7 +293,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.422136628Z"
+    created: "2026-12-03T10:36:47.574105714Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -288,7 +317,7 @@ entries:
     version: 1.2.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.41689346Z"
+    created: "2026-12-03T10:36:47.571552768Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -312,7 +341,7 @@ entries:
     version: 1.2.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.413715665Z"
+    created: "2026-12-03T10:36:47.568341489Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -336,7 +365,7 @@ entries:
     version: 1.2.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.408733513Z"
+    created: "2026-12-03T10:36:47.565440894Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -360,7 +389,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.40550895Z"
+    created: "2026-12-03T10:36:47.56289621Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -384,7 +413,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.4007739Z"
+    created: "2026-12-03T10:36:47.558770563Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -408,7 +437,7 @@ entries:
     version: 1.1.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.39765753Z"
+    created: "2026-12-03T10:36:47.556330582Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -432,7 +461,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.394231219Z"
+    created: "2026-12-03T10:36:47.55245448Z"
     dependencies:
     - alias: temporal-server
       condition: temporal.selfHosted
@@ -456,7 +485,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.388914562Z"
+    created: "2026-12-03T10:36:47.54968005Z"
     description: Sligo Enterprise Platform - Complete application stack
     digest: 1c6879019bb2537f345528d294fa39117657fc2ed115ed230b50ea99bfaa6c77
     home: https://github.com/Sligo-AI/sligo-helm-charts
@@ -474,7 +503,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.387852905Z"
+    created: "2026-12-03T10:36:47.548851718Z"
     description: Sligo Enterprise Platform - Complete application stack
     digest: f04544ed22b85f671375c1ae1a2eab07d66eb172b5688d4076c25acd6ce89868
     home: https://github.com/Sligo-AI/sligo-helm-charts
@@ -492,7 +521,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-29T16:58:45.386704937Z"
+    created: "2026-12-03T10:36:47.548003136Z"
     description: Sligo Cloud Platform - Complete application stack
     digest: 0917c98108595ab08cc526d1afb3a16c6df137b2552ba3b51fc28e475ea09bdc
     home: https://github.com/Sligo-AI/sligo-helm-charts
@@ -508,4 +537,4 @@ entries:
     urls:
     - https://sligo-ai.github.io/sligo-helm-charts/charts/sligo-cloud-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-29T16:58:45.385450981Z"
+generated: "2026-12-03T10:36:47.547060557Z"
